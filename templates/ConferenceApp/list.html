@@ -1,0 +1,19 @@
+<table border="1">
+    <tr>
+        <td>title</td>
+        <td>start date</td>
+        <td>end date</td>
+        <td>location</td>
+    </tr>
+    {% for conf in conferences %}
+    <tr>
+        <td>{{conf.name}}</td>
+        <td>{{conf.start_date}}</td>
+        <td>{{conf.end_date}}</td>
+        <td>{{conf.location}}</td>
+    </tr>
+    {% empty %}
+    <p>no conferences available</p>
+    {% endfor %}
+
+</table>
